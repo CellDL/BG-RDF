@@ -56,7 +56,7 @@ bgf:Quantity
 bgf:BondgraphModel
     a owl:Class ;
     rdfs:subClassOf bg:BondGraph ;
-    dcterms:description "An anergy based model of a physical system, defined by the flow of power between system components" .
+    dcterms:description "An energy based model of a physical system, defined by the flow of power between system components" .
 
 bgf:BondElement
     a owl:Class ;
