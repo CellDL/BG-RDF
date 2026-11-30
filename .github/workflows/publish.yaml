@@ -36,8 +36,7 @@ jobs:
           activate-environment: true
 
       - name: Install PyLode
-        # N.B. pylode 3.4 has issues. See https://github.com/RDFLib/pyLODE/issues/256
-        run: uv pip install pylode==3.3.4
+        run: uv pip install pylode>=3.6.0
 
       - name: Copy ontology sources and use PyLode to build HTML
         run: |
