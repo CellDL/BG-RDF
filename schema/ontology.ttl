@@ -1,15 +1,15 @@
-@prefix bgf: <https://bg-rdf.org/ontologies/bondgraph-framework#> .
+@prefix bg:  <https://w3id.org/bondgraph/core#> .
+@prefix bgf: <https://w3id.org/bondgraph/framework#> .
 @prefix cdt: <https://w3id.org/cdt/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix bg:  <https://w3id.org/bondgraph/core#> .
 
-@base <https://bg-rdf.org/ontologies/bondgraph-framework> .
+@base <https://w3id.org/bondgraph/framework> .
 
-<https://bg-rdf.org/ontologies/bondgraph-framework>
+<https://w3id.org/bondgraph/framework>
     a owl:Ontology ;
     owl:versionInfo "2026-11-03" ;
     owl:versionIRI <https://bg-rdf.org/ontologies/versioned/bondgraph-framework/2026-11-03-ontology.ttl> ;
