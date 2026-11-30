@@ -455,12 +455,12 @@ bgf:hasUnitSystem
 
 bgf:hasBaseUnit
     a owl:ObjectProperty ;
-    dcterms:description "Specify the unit for quantities of a given kind in a unit system." .
+    dcterms:description "Specify the unit for quantities of a given kind in a unit system." ;
     rdfs:domain bgf:UnitSystem .
 
 bgf:hasQuantityKind
     a owl:ObjectProperty, owl:FunctionalProperty ;
-    dcterms:description "The kind of some quantity." .
+    dcterms:description "The kind of some quantity." ;
     rdfs:range qudt:QuantityKind .
 
 #################################################################
