@@ -11,10 +11,11 @@
 
 <https://w3id.org/bondgraph/framework>
     a owl:Ontology ;
-    owl:versionInfo "2026-11-03" ;
-    owl:versionIRI <https://bg-rdf.org/ontologies/versioned/bondgraph-framework/2026-11-03-ontology.ttl> ;
+    owl:versionInfo "1.20261201.0" ;
+    owl:versionIRI <https://w3id.org/bondgraph/framework/1.20261201.0-ontology.ttl> ;
     owl:imports <https://w3id.org/bondgraph/core> ;
     owl:priorVersion
+        <https://bg-rdf.org/ontologies/versioned/bondgraph-framework/2026-11-03-ontology.ttl> ,
         <https://bg-rdf.org/ontologies/versioned/bondgraph-framework/2026-04-12-ontology.ttl> ,
         <https://bg-rdf.org/ontologies/versioned/bondgraph-framework/2026-01-21-ontology.html> ,
         <https://bg-rdf.org/ontologies/versioned/bondgraph-framework/2026-01-21-ontology.ttl> ;
