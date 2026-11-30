@@ -425,6 +425,7 @@ bgf:hasSpecies
     dcterms:description "The entity which an element or junction represents in the physical system described by the bond graph." .
 
 #################################################################
+#   CompositeTemplate properties
 #################################################################
 
 bgf:elementTemplate
