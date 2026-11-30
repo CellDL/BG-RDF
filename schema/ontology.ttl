@@ -3,6 +3,8 @@
 @prefix cdt: <https://w3id.org/cdt/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix qk: <http://qudt.org/vocab/quantitykind/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -434,6 +436,59 @@ bgf:junctionStructure
     a owl:ObjectProperty, owl:FunctionalProperty ;
     rdfs:domain bgf:CompositeTemplate ;
     rdfs:range bgf:JunctionStructure .
+
+#################################################################
+#    Unit systems
+#################################################################
+
+bgf:UnitSystem
+    a owl:Class ;
+    dcterms:description "The units in which a model is built, for example when generating code. Values keep their own units." .
+
+bgf:hasUnitSystem
+    a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain bgf:BondgraphModel ;
+    rdfs:range bgf:UnitSystem .
+
+#################################################################
+
+bgf:hasBaseUnit
+    a owl:ObjectProperty ;
+    dcterms:description "Specify the unit for quantities of a given kind in a unit system." .
+    rdfs:domain bgf:UnitSystem .
+
+bgf:hasQuantityKind
+    a owl:ObjectProperty, owl:FunctionalProperty ;
+    dcterms:description "The kind of some quantity." .
+    rdfs:range qudt:QuantityKind .
+
+#################################################################
+
+bgf:SIUnitSystem
+    a owl:NamedIndividual, bgf:UnitSystem ;
+    dcterms:description "m, s, J, mol, C, K, and cd. The default when a model has no bgf:unitSystem." ;
+    bgf:hasBaseUnit [
+        bgf:hasQuantityKind qk:Length ;
+        bgf:hasUnit "m"^^cdt:ucumunit
+    ], [
+        bgf:hasQuantityKind qk:Time ;
+        bgf:hasUnit "s"^^cdt:ucumunit
+    ], [
+        bgf:hasQuantityKind qk:Energy ;
+        bgf:hasUnit "J"^^cdt:ucumunit
+    ], [
+        bgf:hasQuantityKind qk:AmountOfSubstance ;
+        bgf:hasUnit "mol"^^cdt:ucumunit
+    ], [
+        bgf:hasQuantityKind qk:ElectricCharge ;
+        bgf:hasUnit "C"^^cdt:ucumunit
+    ], [
+        bgf:hasQuantityKind qk:Temperature ;
+        bgf:hasUnit "K"^^cdt:ucumunit
+    ], [
+        bgf:hasQuantityKind qk:LuminousIntensity ;
+        bgf:hasUnit "cd"^^cdt:ucumunit
+    ] .
 
 #################################################################
 #################################################################
